@@ -2,15 +2,15 @@
    Hero Section
 =========================== */
 
-.hero { /* Main hero section */
+.hero { /*main hero section */
     display: flex;
+    min-height: 50vh;
+    height: auto;
+    align-items: center;
+    padding: 1rem 2rem;
 
-    height: 50vh;
-    padding: 2rem;
-    
     background-color: var(--surface);
     color: var(--heading-color);
-
     border-bottom: 1px solid var(--border);
 }
 
@@ -31,8 +31,6 @@
 .hero_left h1 { /* Main heading */
     font-size: 5rem;
     font-weight: bold;
-
-    margin: 0.5rem 1rem 1rem 0;
 }
 
 .hero_left h2 { /* Subtitle */
@@ -60,9 +58,8 @@
 }
 
 .hero_right img { /* Profile image */
-    width: 350px;
+    width: 320px;
     height: auto;
-
     border-radius: 50px;
 }
 
